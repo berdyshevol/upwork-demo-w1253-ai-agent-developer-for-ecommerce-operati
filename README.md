@@ -1,5 +1,10 @@
 # Order Exception Triage Agent — demo
 
+## Live demo
+
+https://upwork-demo-w1253-ai-agent-develope.vercel.app
+
+
 A working pilot of a tool-using AI agent for ecommerce order exceptions. For each case the agent pulls evidence from
 mock Shopify, Odoo, Amazon SP-API and carrier tools, classifies the exception, explains what happened with a citation on
 every sentence, and recommends one action from a fixed allow-list. It abstains when evidence is missing or the
