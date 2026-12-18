@@ -1,0 +1,8 @@
+[
+  { "amazonOrderId": "113-4471920-5520005", "purchaseDate": "2026-12-01T09:00:00Z", "orderStatus": "Shipped", "fulfillmentChannel": "MFN", "orderTotal": 74.0, "currency": "USD",
+    "items": [{ "sku": "THR-WOL-1", "title": "Wool throw, oatmeal", "qty": 1, "price": 74.0 }],
+    "refundStatus": "none", "trackingNumber": "9400111899560001", "latestDeliveryDate": "2026-12-08" },
+  { "amazonOrderId": "113-9902817-7730007", "purchaseDate": "2026-11-28T13:40:00Z", "orderStatus": "Shipped", "fulfillmentChannel": "MFN", "orderTotal": 96.0, "currency": "USD",
+    "items": [{ "sku": "PIL-LIN-2", "title": "Linen pillow covers (2)", "qty": 1, "price": 96.0 }],
+    "refundStatus": "refunded", "refundAmount": 96.0, "refundDate": "2026-12-11", "trackingNumber": "9400111899560007", "latestDeliveryDate": "2026-12-05" }
+]

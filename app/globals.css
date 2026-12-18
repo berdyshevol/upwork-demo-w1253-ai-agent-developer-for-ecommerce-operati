@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+:root { color-scheme: light; }
+body { @apply bg-slate-50 text-slate-900 antialiased; }
+
+/* A clicked citation highlights the trace step or policy clause it points at. */
+:target { @apply ring-2 ring-amber-400 bg-amber-50; scroll-margin-top: 5rem; }

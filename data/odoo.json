@@ -1,0 +1,17 @@
+[
+  { "name": "S04101", "clientOrderRef": "#1001", "state": "sale", "invoiceStatus": "to invoice", "paymentState": "not_paid",
+    "picking": { "name": "WH/OUT/04101", "state": "assigned", "doneAt": null }, "deliveryAddress": "41 Harbor Rd, Portland, ME 04101" },
+  { "name": "S04102", "clientOrderRef": "#1002", "state": "sale", "invoiceStatus": "invoiced", "paymentState": "paid",
+    "picking": { "name": "WH/OUT/04102", "state": "done", "doneAt": "2026-12-09T09:10:00Z" }, "deliveryAddress": "9 Elm St, Madison, WI 53703" },
+  { "name": "S04103", "clientOrderRef": "#1003", "state": "sale", "invoiceStatus": "to invoice", "paymentState": "not_paid",
+    "picking": { "name": "WH/OUT/04103", "state": "assigned", "doneAt": null }, "deliveryAddress": "18 Oak Blvd, Austin, TX 78702" },
+  { "name": "S04104", "clientOrderRef": "#1004", "state": "sale", "invoiceStatus": "invoiced", "paymentState": "paid",
+    "picking": { "name": "WH/OUT/04104", "state": "done", "doneAt": "2026-12-09T15:30:00Z" }, "deliveryAddress": "77 Cedar Ln, Raleigh, NC 27601" },
+  { "name": "S04105", "clientOrderRef": "113-4471920-5520005", "state": "sale", "invoiceStatus": "invoiced", "paymentState": "paid",
+    "picking": { "name": "WH/OUT/04105", "state": "done", "doneAt": "2026-12-02T11:00:00Z" }, "deliveryAddress": "502 Lake Dr, Columbus, OH 43215" },
+  { "name": "S04107", "clientOrderRef": "113-9902817-7730007", "state": "sale", "invoiceStatus": "invoiced", "paymentState": "paid",
+    "picking": { "name": "WH/OUT/04107", "state": "done", "doneAt": "2026-11-29T10:20:00Z" }, "deliveryAddress": "61 Maple St, Tacoma, WA 98402" },
+  { "name": "S04108", "clientOrderRef": "#1008", "state": "sale", "invoiceStatus": "invoiced", "paymentState": "paid",
+    "picking": { "name": "WH/OUT/04108", "state": "done", "doneAt": "2026-12-07T08:45:00Z", "movedLines": [{ "sku": "KNF-CHF-8", "qty": 1 }], "backorder": { "sku": "SHP-WHT-1", "qty": 1 } },
+    "deliveryAddress": "3 Quarry St, Burlington, VT 05401" }
+]

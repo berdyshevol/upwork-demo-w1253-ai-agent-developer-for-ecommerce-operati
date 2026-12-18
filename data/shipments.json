@@ -1,0 +1,7 @@
+[
+  { "trackingNumber": "1Z88A0420311", "carrier": "UPS", "status": "delivered", "lastScanAt": "2026-12-12T14:02:00Z", "lastScanLocation": "Madison, WI", "events": ["2026-12-09 label created", "2026-12-09 picked up", "2026-12-12 delivered"] },
+  { "trackingNumber": "1Z88A0420477", "carrier": "UPS", "status": "label_created", "lastScanAt": null, "lastScanLocation": null, "events": ["2026-12-09 label created"] },
+  { "trackingNumber": "9400111899560001", "carrier": "USPS", "status": "in_transit", "lastScanAt": "2026-12-05T06:31:00Z", "lastScanLocation": "Chicago, IL NDC", "events": ["2026-12-02 accepted", "2026-12-03 in transit", "2026-12-05 arrived at Chicago, IL NDC"] },
+  { "trackingNumber": "9400111899560007", "carrier": "USPS", "status": "delivered", "lastScanAt": "2026-12-04T17:15:00Z", "lastScanLocation": "Tacoma, WA", "events": ["2026-11-29 accepted", "2026-12-04 delivered"] },
+  { "trackingNumber": "1Z88A0420590", "carrier": "UPS", "status": "delivered", "lastScanAt": "2026-12-10T12:40:00Z", "lastScanLocation": "Burlington, VT", "events": ["2026-12-07 picked up", "2026-12-10 delivered"] }
+]

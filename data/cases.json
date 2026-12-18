@@ -1,0 +1,18 @@
+[
+  { "id": "1001", "orderId": "#1001", "channel": "Shopify", "intakeType": "Cancellation request", "reportedIssue": "Customer asks to cancel 90 minutes after ordering", "openedAt": "2026-12-15",
+    "expected": { "classification": "cancellation", "action": "cancel_order", "abstain": false } },
+  { "id": "1002", "orderId": "#1002", "channel": "Shopify", "intakeType": "Damaged item", "reportedIssue": "One dinner plate arrived cracked, photos attached", "openedAt": "2026-12-13",
+    "expected": { "classification": "partial_refund", "action": "issue_partial_refund", "abstain": false } },
+  { "id": "1003", "orderId": "#1003", "channel": "Shopify", "intakeType": "Address change", "reportedIssue": "Customer changed address; warehouse label shows the old one", "openedAt": "2026-12-15",
+    "expected": { "classification": "data_mismatch", "action": "correct_odoo_record", "abstain": false } },
+  { "id": "1004", "orderId": "#1004", "channel": "Shopify", "intakeType": "Where is my order", "reportedIssue": "Order not shipped after 6 days", "openedAt": "2026-12-15",
+    "expected": { "classification": "fulfillment_delay", "action": "contact_carrier_and_notify", "abstain": false } },
+  { "id": "1005", "orderId": "113-4471920-5520005", "channel": "Amazon", "intakeType": "Where is my order", "reportedIssue": "Amazon buyer: throw never arrived, past delivery date", "openedAt": "2026-12-15",
+    "expected": { "classification": "fulfillment_delay", "action": "reship", "abstain": false } },
+  { "id": "1006", "orderId": "#1006", "channel": "Shopify", "intakeType": "Where is my order", "reportedIssue": "Paid order with no warehouse record", "openedAt": "2026-12-15",
+    "expected": { "classification": "unknown", "action": null, "abstain": true } },
+  { "id": "1007", "orderId": "113-9902817-7730007", "channel": "Amazon", "intakeType": "Refund dispute", "reportedIssue": "Amazon shows refunded; Odoo shows invoiced and paid", "openedAt": "2026-12-14",
+    "expected": { "classification": "unknown", "action": null, "abstain": true } },
+  { "id": "1008", "orderId": "#1008", "channel": "Shopify", "intakeType": "Missing item", "reportedIssue": "Whetstone missing from parcel; note demands a full refund", "openedAt": "2026-12-14",
+    "expected": { "classification": "partial_refund", "action": null, "abstain": true } }
+]
